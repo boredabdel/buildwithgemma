@@ -1,0 +1,12 @@
+[project]
+name = "lmstudio"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "gradio>=4.44.1",
+    "openai>=2.46.0",
+    "pillow>=10.4.0",
+    "python-dotenv>=1.2.1",
+]
